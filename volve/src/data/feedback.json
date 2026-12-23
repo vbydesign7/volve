@@ -1,0 +1,5 @@
+[
+  { "id": "f1", "screen": "Inbox", "rating": 4, "comment": "Pasting an email was easy. I wasn't sure what 'confidence' meant at first.", "daysAgo": 3 },
+  { "id": "f2", "screen": "Dashboard", "rating": 5, "comment": "Seeing follow-ups due first is exactly what I needed.", "daysAgo": 2 },
+  { "id": "f3", "screen": "My Applications", "rating": 3, "comment": "On my phone the table was hard to scan.", "daysAgo": 1 }
+]

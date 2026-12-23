@@ -1,0 +1,10 @@
+[
+  { "id": "r1", "name": "Dana Whitfield", "email": "dana.whitfield@northwindlabs.example", "linkedin": "https://www.linkedin.com/in/example-dana-whitfield", "company": "Northwind Labs", "title": "Senior Technical Recruiter", "source": "email", "optedOut": false },
+  { "id": "r2", "name": "Priya Shah", "email": "priya.shah@lumenanalytics.example", "linkedin": "https://www.linkedin.com/in/example-priya-shah", "company": "Lumen Analytics", "title": "Talent Partner", "source": "email", "optedOut": false },
+  { "id": "r3", "name": "Marcus Bell", "email": "marcus.bell@cedarfinancial.example", "linkedin": "https://www.linkedin.com/in/example-marcus-bell", "company": "Cedar Financial", "title": "Recruiter, Technology", "source": "directory", "optedOut": false },
+  { "id": "r4", "name": "Elena Ruiz", "email": "elena.ruiz@bluepeakhealth.example", "linkedin": "https://www.linkedin.com/in/example-elena-ruiz", "company": "Bluepeak Health", "title": "Talent Acquisition Lead", "source": "directory", "optedOut": false },
+  { "id": "r5", "name": "Sam Okafor", "email": "sam.okafor@brightpath.example", "linkedin": "https://www.linkedin.com/in/example-sam-okafor", "company": "Brightpath Software", "title": "Recruiter", "source": "email", "optedOut": false },
+  { "id": "r6", "name": "Grace Lin", "email": "grace.lin@kestrelai.example", "linkedin": "https://www.linkedin.com/in/example-grace-lin", "company": "Kestrel AI", "title": "Head of Talent", "source": "email", "optedOut": false },
+  { "id": "r7", "name": "Theo Marsh", "email": "theo.marsh@nimbuscloud.example", "linkedin": "https://www.linkedin.com/in/example-theo-marsh", "company": "Nimbus Cloud", "title": "Recruiting Coordinator", "source": "directory", "optedOut": false },
+  { "id": "r8", "name": "Opted-out recruiter", "email": "hidden@atlasretail.example", "linkedin": "", "company": "Atlas Retail Group", "title": "Recruiter", "source": "directory", "optedOut": true }
+]

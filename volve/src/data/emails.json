@@ -1,0 +1,14 @@
+[
+  { "id": "e1", "daysAgo": 2, "from": "Priya Shah <priya.shah@lumenanalytics.example>", "subject": "Next steps - Product Analyst",
+    "body": "Hi Alex,\n\nThanks for applying! We'd like to invite you to an interview for the Product Analyst position at Lumen Analytics. Please share your availability for next week.\n\nBest,\nPriya", "state": "processed", "applicationId": "a2",
+    "parsed": { "company": "Lumen Analytics", "role": "Product Analyst", "status": "Interview Invitation", "confidence": 0.94, "source": "ai" } },
+  { "id": "e2", "daysAgo": 9, "from": "Harbor & Pine Careers <careers@harborandpine.example>", "subject": "Your application to Harbor & Pine",
+    "body": "Hi Alex,\n\nThank you for your interest in the Revenue Operations Analyst role. Unfortunately, we have decided to move forward with other candidates.\n\nThe Harbor & Pine Talent Team", "state": "processed", "applicationId": "a5",
+    "parsed": { "company": "Harbor & Pine", "role": "Revenue Operations Analyst", "status": "Rejected", "confidence": 0.97, "source": "ai" } },
+  { "id": "e3", "daysAgo": 1, "from": "Jordan Lee <jordan.lee@fernwoodmedia.example>", "subject": "Quick question",
+    "body": "Hi Alex,\n\nDo you have some time this week? I'd love to talk about the role and your background.\n\nJordan", "state": "needs_review", "applicationId": null,
+    "parsed": { "company": "Fernwood Media", "role": "", "status": "Recruiter Screen", "confidence": 0.55, "source": "ai" } },
+  { "id": "e4", "daysAgo": 0, "from": "Workday <no-reply@myworkdayjobs.example>", "subject": "Update on your application",
+    "body": "There has been an update to the status of your application. Please sign in to your candidate home to view it.", "state": "needs_review", "applicationId": null,
+    "parsed": { "company": "", "role": "", "status": null, "confidence": 0.3, "source": "ai" } }
+]
