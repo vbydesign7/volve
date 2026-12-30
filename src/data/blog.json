@@ -1,0 +1,103 @@
+[
+ {
+  "slug": "billing-ops-to-product",
+  "title": "From billing ops to product: what actually got me hired",
+  "author": "Renee Alvarez",
+  "authorRole": "Mentor · Product Manager",
+  "daysAgo": 3,
+  "tags": [
+   "Career switch",
+   "Community story"
+  ],
+  "excerpt": "I sent 60 applications before I changed one thing: I stopped describing tasks and started describing decisions.",
+  "body": "I spent four years in billing operations. When I decided to move into product, I assumed the hard part would be learning new tools. It wasn't. The hard part was explaining why my old job counted.\n\n## What didn't work\n\nMy first résumé listed what I did every day: reconciled invoices, fixed quote errors, ran month-end reports. Recruiters read it as an operations résumé, because it was one.\n\n## What changed\n\nI rewrote every bullet around a decision I made and what happened next.\n- \"Reconciled invoices\" became \"Found the root cause of 30% of billing disputes and worked with engineering to fix the quote template.\"\n- \"Ran reports\" became \"Built the dashboard sales leaders used to decide which discounts to stop offering.\"\n\nThat second version is a product story: a problem, a decision, a result.\n\n## What I'd tell you\n\nPick your three best stories and practise telling each in under two minutes. Ask someone who already made the switch to listen and push back. That is exactly what the group sessions here are for.",
+  "topic": "Career switch",
+  "likes": 42,
+  "comments": [
+   {
+    "author": "Jordan Ellis",
+    "daysAgo": 2,
+    "text": "The \"problem, decision, result\" rewrite is exactly what got me my first recruiter screen. Thank you for this."
+   },
+   {
+    "author": "Ben Navarro",
+    "daysAgo": 1,
+    "text": "Did you include your ops metrics on the résumé or save them for interviews?"
+   }
+  ]
+ },
+ {
+  "slug": "job-tracker-update",
+  "title": "Product update: one Job tracker, two views",
+  "author": "The volve. team",
+  "authorRole": "Product update",
+  "daysAgo": 1,
+  "tags": [
+   "Product update"
+  ],
+  "excerpt": "My Applications and Jobs are now one page. General shows what you applied to next to open jobs ranked by match; Master list shows everything in one table.",
+  "body": "We heard the same thing in almost every interview: people kept two lists, one of jobs they had applied to and one of jobs they meant to apply to. So the Job tracker now does both.\n\n## General\n\nApplied to sits on the left and Open jobs on the right, each with its total count at the top. Open jobs are ranked by match rate, and each shows your chance of hearing back. Tap \"I applied\" and the job moves to the left.\n\n## Master list\n\nEvery job you're tracking in one numbered table: job title, company, recruiter info, type of work and status. Change the type of work or status right in the row.\n\n## How match rate works\n\nIt's a simple, explainable score, not a black box:\n- Role fit with your target role\n- Industry or skills overlap\n- Remote, or in your city\n- Posted in the last 48 hours\n\nTell us what you think with the Feedback button on any screen.",
+  "topic": "Product updates",
+  "likes": 18,
+  "comments": []
+ },
+ {
+  "slug": "why-ten-days",
+  "title": "Why we nudge you to follow up after 10 quiet days",
+  "author": "The volve. team",
+  "authorRole": "How volve. works",
+  "daysAgo": 8,
+  "tags": [
+   "Follow-ups"
+  ],
+  "excerpt": "Too soon feels pushy, too late gets lost. Here's how we picked the default, and how to make the follow-up worth reading.",
+  "body": "Recruiters we spoke with during research gave a consistent answer: a short, polite follow-up is welcome once the first week or so has passed. Much sooner and the role may still be collecting applications. Much later and the shortlist is often set.\n\n## Why 10 days\n\nTen days covers two working weeks for most hiring teams, which is usually enough for a first screen to happen. It's a default, not a rule: you can snooze any follow-up.\n\n## What makes a good follow-up\n\n- One short paragraph, not a second cover letter\n- One specific reason you fit, ideally something new since you applied\n- A clear, easy ask: \"Is there anything else I can share?\"\n\nThe AI drafts in volve. follow this shape, and you always review and send them yourself.",
+  "topic": "Job search",
+  "likes": 27,
+  "comments": []
+ },
+ {
+  "slug": "inside-a-group-session",
+  "title": "Inside a group session: the mock interview circle",
+  "author": "Kwame Asante",
+  "authorRole": "Mentor · Associate PM",
+  "daysAgo": 12,
+  "tags": [
+   "Group sessions",
+   "Interviews"
+  ],
+  "excerpt": "Six people, one question each, honest feedback. Why practising in a small group beats rehearsing alone.",
+  "body": "When I was job hunting, I practised answers alone in my car. I sounded great to myself. In real interviews I rambled.\n\n## How the circle works\n\nWe meet for 75 minutes, six people at most. Each person answers one product-sense question out loud. Everyone else writes down one thing that worked and one thing to change. Then we swap.\n\n## Why a group helps\n\nYou hear five other answers to similar questions, which shows you what \"good\" sounds like faster than any guide. And getting feedback from peers is lower pressure than from a hiring manager.\n\n## How to get the most out of it\n\n- Come with one real job post in mind\n- Answer in two to three minutes, then stop\n- Write down the feedback; don't debate it in the moment\n\nReserve a seat under Mentorship group sessions. Seats are capped so everyone gets a turn.",
+  "topic": "Interviews",
+  "likes": 15,
+  "comments": [
+   {
+    "author": "Maya Chen",
+    "daysAgo": 9,
+    "text": "Joined one of these last month. Hearing five other answers to the same question was eye-opening."
+   }
+  ]
+ },
+ {
+  "slug": "layoff-to-offer",
+  "title": "Layoff to offer: what my week looked like",
+  "author": "Maya Chen",
+  "authorRole": "Community member · Associate PM",
+  "daysAgo": 18,
+  "tags": [
+   "Community story",
+   "Routine"
+  ],
+  "excerpt": "No 12-hour days. A simple weekly routine with time for applications, people and rest.",
+  "body": "After my layoff I tried to treat the job search like a full-time job and burned out in three weeks. What finally worked was a routine I could keep.\n\n## My weekly routine\n\n- Monday: pick five roles worth a tailored application\n- Tuesday and Wednesday: write and send those five\n- Thursday: follow-ups and one coffee chat with someone in my network\n- Friday: one practice interview, then a proper break\n\n## What I tracked\n\nI kept every application in one list with its status, the recruiter's name and whether it was remote or in office. Seeing \"Interviewing\" appear on a few rows kept me going on the quiet weeks.\n\n## The honest part\n\nSome weeks nothing moved. That's normal. The routine meant I still did the things that eventually led to the offer, even when I didn't feel like it.",
+  "topic": "Job search",
+  "likes": 56,
+  "comments": [
+   {
+    "author": "Aisha Bello",
+    "daysAgo": 10,
+    "text": "Friday rest day is underrated. I burned out the first month doing 7 days a week."
+   }
+  ]
+ }
+]

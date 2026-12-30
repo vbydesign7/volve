@@ -1,0 +1,213 @@
+[
+ {
+  "id": "n1",
+  "name": "Jordan Ellis",
+  "type": "Peer",
+  "headline": "Switching from customer success to product",
+  "company": "Open to work",
+  "location": "Orlando, FL",
+  "mutual": 4,
+  "tags": [
+   "Career switch",
+   "SaaS"
+  ],
+  "about": "Five years in customer success at B2B SaaS companies. Now moving into product, focused on onboarding and retention.",
+  "experience": [
+   {
+    "title": "Senior Customer Success Manager",
+    "company": "Cloudline Software",
+    "years": "2021–2026"
+   }
+  ],
+  "skills": [
+   "Onboarding",
+   "Customer research",
+   "SQL"
+  ]
+ },
+ {
+  "id": "n2",
+  "name": "Maya Chen",
+  "type": "Peer",
+  "headline": "Former billing analyst, now Associate PM",
+  "company": "Brightline Learning",
+  "location": "Remote (US)",
+  "mutual": 6,
+  "tags": [
+   "APM",
+   "Edtech"
+  ],
+  "about": "Billing analyst turned Associate PM. Happy to talk about making the switch and building a portfolio project.",
+  "experience": [
+   {
+    "title": "Associate Product Manager",
+    "company": "Brightline Learning",
+    "years": "2025–present"
+   },
+   {
+    "title": "Billing Analyst",
+    "company": "Harbor Utilities",
+    "years": "2020–2025"
+   }
+  ],
+  "skills": [
+   "Roadmaps",
+   "Billing systems",
+   "User interviews"
+  ]
+ },
+ {
+  "id": "n3",
+  "name": "Carlos Medina",
+  "type": "Recruiter",
+  "headline": "Technical recruiter, product and data roles",
+  "company": "Greenleaf Bank",
+  "location": "Tampa, FL",
+  "mutual": 2,
+  "tags": [
+   "Fintech",
+   "Hiring now"
+  ],
+  "about": "I recruit for product, data and analytics roles across our Tampa and remote teams.",
+  "experience": [
+   {
+    "title": "Technical Recruiter",
+    "company": "Greenleaf Bank",
+    "years": "2022–present"
+   }
+  ],
+  "skills": [
+   "Recruiting",
+   "Fintech"
+  ]
+ },
+ {
+  "id": "n4",
+  "name": "Aisha Bello",
+  "type": "Peer",
+  "headline": "Business systems analyst, Quote-to-Cash",
+  "company": "Copperline SaaS",
+  "location": "Remote (US)",
+  "mutual": 9,
+  "tags": [
+   "Quote-to-Cash",
+   "Salesforce"
+  ],
+  "about": "Quote-to-cash systems in Salesforce CPQ and NetSuite. Interested in product operations.",
+  "experience": [
+   {
+    "title": "Business Systems Analyst",
+    "company": "Copperline SaaS",
+    "years": "2023–present"
+   }
+  ],
+  "skills": [
+   "Salesforce CPQ",
+   "NetSuite",
+   "Process design"
+  ]
+ },
+ {
+  "id": "n5",
+  "name": "Tom Fischer",
+  "type": "Hiring manager",
+  "headline": "Group PM, payments platform",
+  "company": "Summit Learning",
+  "location": "Atlanta, GA",
+  "mutual": 1,
+  "tags": [
+   "Payments",
+   "Hiring now"
+  ],
+  "about": "I lead PMs on our payments platform and like hiring people who know how money actually moves.",
+  "experience": [
+   {
+    "title": "Group Product Manager",
+    "company": "Summit Learning",
+    "years": "2022–present"
+   }
+  ],
+  "skills": [
+   "Payments",
+   "Hiring",
+   "Strategy"
+  ]
+ },
+ {
+  "id": "n6",
+  "name": "Grace Okafor",
+  "type": "Recruiter",
+  "headline": "Talent partner for operations and analytics",
+  "company": "Pinecrest Health",
+  "location": "Orlando, FL",
+  "mutual": 3,
+  "tags": [
+   "Healthcare",
+   "Analytics"
+  ],
+  "about": "Talent partner for operations and analytics teams in healthcare.",
+  "experience": [
+   {
+    "title": "Talent Partner",
+    "company": "Pinecrest Health",
+    "years": "2021–present"
+   }
+  ],
+  "skills": [
+   "Recruiting",
+   "Healthcare"
+  ]
+ },
+ {
+  "id": "n7",
+  "name": "Ben Navarro",
+  "type": "Peer",
+  "headline": "Laid off from fintech ops, looking at product ops",
+  "company": "Open to work",
+  "location": "Jacksonville, FL",
+  "mutual": 2,
+  "tags": [
+   "Product ops",
+   "Fintech"
+  ],
+  "about": "Fintech operations for six years. Looking at product operations and business analyst roles.",
+  "experience": [
+   {
+    "title": "Payments Operations Lead",
+    "company": "Rivet Pay",
+    "years": "2020–2026"
+   }
+  ],
+  "skills": [
+   "Payments ops",
+   "Reporting",
+   "Vendor management"
+  ]
+ },
+ {
+  "id": "n8",
+  "name": "Hannah Weiss",
+  "type": "Hiring manager",
+  "headline": "Director of Product Operations",
+  "company": "Northwind Labs",
+  "location": "Remote (US)",
+  "mutual": 5,
+  "tags": [
+   "Product ops",
+   "SaaS"
+  ],
+  "about": "I run product operations and look for people who bring order to messy processes.",
+  "experience": [
+   {
+    "title": "Director of Product Operations",
+    "company": "Northwind Labs",
+    "years": "2023–present"
+   }
+  ],
+  "skills": [
+   "Product ops",
+   "Tooling",
+   "Leadership"
+  ]
+ }
+]

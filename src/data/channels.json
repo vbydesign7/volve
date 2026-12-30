@@ -1,0 +1,109 @@
+{
+ "channels": [
+  {
+   "id": "general",
+   "name": "general",
+   "topic": "Introductions and anything job-search related"
+  },
+  {
+   "id": "job-leads",
+   "name": "job-leads",
+   "topic": "Share roles you've found. Add the link and the location."
+  },
+  {
+   "id": "product-management",
+   "name": "product-management",
+   "topic": "Breaking into and growing in product"
+  },
+  {
+   "id": "career-switchers",
+   "name": "career-switchers",
+   "topic": "For everyone changing fields: wins, questions, support"
+  },
+  {
+   "id": "interview-prep",
+   "name": "interview-prep",
+   "topic": "Practice partners, mock interviews and questions you were asked"
+  }
+ ],
+ "messages": [
+  {
+   "channel": "general",
+   "from": "n2",
+   "minutesAgo": 2880,
+   "text": "Welcome to everyone who joined this week! Say hi and tell us what role you're aiming for."
+  },
+  {
+   "channel": "general",
+   "from": "n7",
+   "minutesAgo": 2700,
+   "text": "Hi all, Ben here. Six years in payments ops, looking at product ops and BA roles in Florida or remote."
+  },
+  {
+   "channel": "general",
+   "from": "n1",
+   "minutesAgo": 1500,
+   "text": "Reminder: Faisal's \"How to network\" group session is on Dec 31 at 8 PM ET. Seats are filling up."
+  },
+  {
+   "channel": "job-leads",
+   "from": "n3",
+   "minutesAgo": 600,
+   "text": "We just opened an Associate Product Manager role at Greenleaf Bank, remote (US). Happy to answer questions here or by DM."
+  },
+  {
+   "channel": "job-leads",
+   "from": "n4",
+   "minutesAgo": 300,
+   "text": "Copperline is hiring a Business Systems Analyst for Quote-to-Cash, remote. Salesforce CPQ experience is a big plus."
+  },
+  {
+   "channel": "job-leads",
+   "from": "n6",
+   "minutesAgo": 90,
+   "text": "Pinecrest Health has a Product Analyst opening in Orlando (in office). Posted yesterday."
+  },
+  {
+   "channel": "product-management",
+   "from": "n5",
+   "minutesAgo": 2000,
+   "text": "Hiring manager tip: in a case study, tell me what you decided NOT to build and why. It's the part I remember."
+  },
+  {
+   "channel": "product-management",
+   "from": "n2",
+   "minutesAgo": 1900,
+   "text": "+1. My portfolio project got way more interest once I added a short trade-offs section."
+  },
+  {
+   "channel": "product-management",
+   "from": "n8",
+   "minutesAgo": 400,
+   "text": "Product ops is a great bridge role if you come from operations. Ask me anything about it this week."
+  },
+  {
+   "channel": "career-switchers",
+   "from": "n1",
+   "minutesAgo": 800,
+   "text": "Small win: first PM recruiter screen next Tuesday! Rewriting my CS bullets as product stories made the difference."
+  },
+  {
+   "channel": "career-switchers",
+   "from": "n7",
+   "minutesAgo": 760,
+   "text": "Congrats Jordan! That's huge."
+  },
+  {
+   "channel": "interview-prep",
+   "from": "n4",
+   "minutesAgo": 1200,
+   "text": "Looking for a mock interview partner for product-sense questions this weekend. Anyone?"
+  },
+  {
+   "channel": "dm:n1",
+   "from": "n1",
+   "minutesAgo": 45,
+   "text": "Hey! Saw you're also targeting APM roles in Orlando. Want to swap résumé feedback this week?"
+  }
+ ]
+}

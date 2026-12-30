@@ -1,0 +1,151 @@
+[
+ {
+  "id": "c1",
+  "name": "Jamie Chen",
+  "role": "Business Systems Analyst",
+  "appliedDaysAgo": 3,
+  "status": "Viewed",
+  "location": "Tampa, FL",
+  "headline": "Salesforce admin, 4 years in fintech operations",
+  "consent": true,
+  "skills": [
+   "Salesforce",
+   "SQL",
+   "Process design"
+  ]
+ },
+ {
+  "id": "c2",
+  "name": "Morgan Patel",
+  "role": "Business Systems Analyst",
+  "appliedDaysAgo": 6,
+  "status": "Recruiter Screen",
+  "location": "Remote (US)",
+  "headline": "ERP analyst moving from manufacturing to financial services",
+  "consent": true,
+  "skills": [
+   "NetSuite",
+   "ERP",
+   "Requirements"
+  ]
+ },
+ {
+  "id": "c3",
+  "name": "Riley Johnson",
+  "role": "Product Analyst",
+  "appliedDaysAgo": 9,
+  "status": "Sent",
+  "location": "Orlando, FL",
+  "headline": "Data analyst with SQL and Looker; laid off in October",
+  "consent": true,
+  "skills": [
+   "SQL",
+   "Looker",
+   "A/B testing"
+  ]
+ },
+ {
+  "id": "c4",
+  "name": "Taylor Brooks",
+  "role": "Business Systems Analyst",
+  "appliedDaysAgo": 15,
+  "status": "Sent",
+  "location": "Atlanta, GA",
+  "headline": "Billing operations lead, NetSuite and CPQ",
+  "consent": true,
+  "skills": [
+   "NetSuite",
+   "Salesforce CPQ",
+   "Billing"
+  ]
+ },
+ {
+  "id": "c5",
+  "name": "Avery Santos",
+  "role": "Product Analyst",
+  "appliedDaysAgo": 20,
+  "status": "Interviewing",
+  "location": "Remote (US)",
+  "headline": "Growth analyst, A/B testing and dashboards",
+  "consent": true,
+  "skills": [
+   "A/B testing",
+   "Dashboards",
+   "Python"
+  ]
+ },
+ {
+  "id": "c6",
+  "name": "Quinn Harper",
+  "role": "Product Analyst",
+  "appliedDaysAgo": 1,
+  "status": "Sent",
+  "location": "Orlando, FL",
+  "headline": "Customer insights analyst, survey design and SQL",
+  "consent": true,
+  "skills": [
+   "SQL",
+   "Surveys",
+   "Tableau"
+  ]
+ },
+ {
+  "id": "c7",
+  "name": "Drew Kim",
+  "role": "Associate Product Manager",
+  "appliedDaysAgo": 4,
+  "status": "Viewed",
+  "location": "Remote (US)",
+  "headline": "Operations lead moving into product, Wharton PM certificate",
+  "consent": true,
+  "skills": [
+   "Roadmaps",
+   "Process design",
+   "Jira"
+  ]
+ },
+ {
+  "id": "c8",
+  "name": "Sasha Ortiz",
+  "role": "Associate Product Manager",
+  "appliedDaysAgo": 12,
+  "status": "Interview Invitation",
+  "location": "Tampa, FL",
+  "headline": "Former teacher turned UX researcher",
+  "consent": true,
+  "skills": [
+   "User interviews",
+   "Figma",
+   "Research"
+  ]
+ },
+ {
+  "id": "c9",
+  "name": "Jules Martin",
+  "role": "Business Systems Analyst",
+  "appliedDaysAgo": 25,
+  "status": "Offer",
+  "location": "Remote (US)",
+  "headline": "Quote-to-cash analyst, Salesforce CPQ and Zuora",
+  "consent": true,
+  "skills": [
+   "Salesforce CPQ",
+   "Zuora",
+   "SQL"
+  ]
+ },
+ {
+  "id": "c10",
+  "name": "Cam Rivera",
+  "role": "Product Analyst",
+  "appliedDaysAgo": 18,
+  "status": "Rejected",
+  "location": "Miami, FL",
+  "headline": "Marketing analyst, GA4 and dashboards",
+  "consent": true,
+  "skills": [
+   "GA4",
+   "Dashboards"
+  ]
+ }
+]

@@ -1,0 +1,137 @@
+[
+ {
+  "id": "s1",
+  "title": "How to network",
+  "host": {
+   "name": "Faisal Khan",
+   "role": "Guest host"
+  },
+  "start": "2026-12-31T20:00:00-05:00",
+  "minutes": 60,
+  "capacity": 30,
+  "taken": 12,
+  "topic": "Networking",
+  "level": "All levels",
+  "description": "How to reach out without feeling awkward, what to say in a 15-minute conversation, and how to stay in touch so your network keeps working for you."
+ },
+ {
+  "id": "s2",
+  "title": "How to get that promotion",
+  "host": {
+   "name": "Linda Park",
+   "role": "Director of Product"
+  },
+  "start": "2027-01-07T20:00:00-05:00",
+  "minutes": 60,
+  "capacity": 30,
+  "taken": 7,
+  "topic": "Career growth",
+  "level": "All levels",
+  "description": "Make your impact visible, have the promotion conversation with your manager, and build the case with results rather than hours worked."
+ },
+ {
+  "id": "s3",
+  "title": "How to break into Software Engineering",
+  "host": {
+   "name": "Host to be announced",
+   "role": ""
+  },
+  "start": "2027-01-14T20:00:00-05:00",
+  "minutes": 60,
+  "capacity": 30,
+  "taken": 4,
+  "topic": "Career switch",
+  "level": "Beginner",
+  "description": "Paths into software engineering from another career: what to learn first, how to build a portfolio employers trust, and how to land a first role."
+ },
+ {
+  "id": "s4",
+  "title": "Turning ops wins into product stories",
+  "host": {
+   "name": "Renee Alvarez",
+   "role": "Product Manager at a fintech"
+  },
+  "start": "2027-01-05T18:00:00-05:00",
+  "minutes": 60,
+  "capacity": 12,
+  "taken": 9,
+  "topic": "Career switch",
+  "level": "All levels",
+  "description": "Bring one project you're proud of. We'll rewrite it as a product story with a problem, a decision and a result."
+ },
+ {
+  "id": "s5",
+  "title": "Mock interview circle: product sense",
+  "host": {
+   "name": "Kwame Asante",
+   "role": "Associate PM at a SaaS company"
+  },
+  "start": "2027-01-09T11:00:00-05:00",
+  "minutes": 75,
+  "capacity": 6,
+  "taken": 5,
+  "topic": "Interviews",
+  "level": "Interviewing",
+  "description": "Small group. Everyone answers one product-sense question live and gets feedback from the group and Kwame."
+ },
+ {
+  "id": "s6",
+  "title": "Portfolio office hours",
+  "host": {
+   "name": "Linda Park",
+   "role": "Director of Product"
+  },
+  "start": "2027-01-12T12:00:00-05:00",
+  "minutes": 45,
+  "capacity": 20,
+  "taken": 11,
+  "topic": "Portfolio",
+  "level": "All levels",
+  "description": "Linda reviews three portfolios on screen and explains how hiring managers read them in the first two minutes."
+ },
+ {
+  "id": "s7",
+  "title": "Negotiating your first offer after a layoff",
+  "host": {
+   "name": "Renee Alvarez",
+   "role": "Product Manager at a fintech"
+  },
+  "start": "2027-01-21T18:30:00-05:00",
+  "minutes": 60,
+  "capacity": 25,
+  "taken": 8,
+  "topic": "Offers",
+  "level": "Offer stage",
+  "description": "How to ask for more without risking the offer, with scripts you can adapt."
+ },
+ {
+  "id": "s8",
+  "title": "Using AI in your job search, responsibly",
+  "host": {
+   "name": "Kwame Asante",
+   "role": "Associate PM at a SaaS company"
+  },
+  "start": "2027-01-28T19:00:00-05:00",
+  "minutes": 45,
+  "capacity": 40,
+  "taken": 6,
+  "topic": "AI & tools",
+  "level": "All levels",
+  "description": "Live demo: researching a role, tailoring a résumé and practising an interview with AI, and where to stop and use your own judgment."
+ },
+ {
+  "id": "s9",
+  "title": "Résumé teardown, live",
+  "host": {
+   "name": "Linda Park",
+   "role": "Director of Product"
+  },
+  "start": "2026-12-17T19:00:00-05:00",
+  "minutes": 60,
+  "capacity": 30,
+  "taken": 30,
+  "topic": "Portfolio",
+  "level": "All levels",
+  "description": "Three volunteer résumés reviewed line by line, with before-and-after rewrites."
+ }
+]

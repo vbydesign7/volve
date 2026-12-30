@@ -1,0 +1,77 @@
+{
+ "Cedar Financial": {
+  "tagline": "Banking that small businesses actually enjoy",
+  "about": "Cedar Financial builds lending and payments tools for small businesses across the Southeast. Our technology team of about 120 people works from Tampa and remotely across the US.",
+  "industry": "Financial services",
+  "size": "500–1,000 employees",
+  "location": "Tampa, FL",
+  "website": "https://example.com/cedar",
+  "benefits": [
+   "Hybrid or remote options",
+   "401(k) with 5% match",
+   "Health, dental and vision from day one",
+   "$1,500 yearly learning budget",
+   "Volunteer days"
+  ],
+  "process": [
+   {
+    "stage": "Application review",
+    "typical": "We reply within 7 days"
+   },
+   {
+    "stage": "Recruiter screen",
+    "typical": "30 minutes, video"
+   },
+   {
+    "stage": "Hiring manager interview",
+    "typical": "45 minutes"
+   },
+   {
+    "stage": "Team interviews",
+    "typical": "Two 45-minute conversations"
+   },
+   {
+    "stage": "Offer",
+    "typical": "Decision within 5 days of the last interview"
+   }
+  ],
+  "jobs": [
+   {
+    "title": "Business Systems Analyst",
+    "location": "Tampa, FL (hybrid)",
+    "remote": false,
+    "salary": "$85k–$100k",
+    "tags": [
+     "Salesforce",
+     "NetSuite",
+     "Requirements"
+    ],
+    "postedDaysAgo": 20
+   },
+   {
+    "title": "Product Analyst",
+    "location": "Remote (US)",
+    "remote": true,
+    "salary": "$80k–$95k",
+    "tags": [
+     "SQL",
+     "Dashboards",
+     "Experimentation"
+    ],
+    "postedDaysAgo": 15
+   },
+   {
+    "title": "Associate Product Manager",
+    "location": "Tampa, FL (hybrid)",
+    "remote": false,
+    "salary": "$95k–$110k",
+    "tags": [
+     "Fintech",
+     "Roadmaps",
+     "Agile"
+    ],
+    "postedDaysAgo": 6
+   }
+  ]
+ }
+}
